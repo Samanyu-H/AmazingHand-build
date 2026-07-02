@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/samanyuholla/Documents/Robotics/AmazingHand/Demo/AHSimulation/AHSimulation/mj_mink_right.py", line 322, in <module>
+    main()
+  File "/Users/samanyuholla/Documents/Robotics/AmazingHand/Demo/AHSimulation/AHSimulation/mj_mink_right.py", line 318, in main
+    client.run()
+  File "/Users/samanyuholla/Documents/Robotics/AmazingHand/Demo/AHSimulation/AHSimulation/mj_mink_right.py", line 130, in run
+    with mujoco.viewer.launch_passive(self.model, self.data) as viewer:
+{"timestamp":"2026-07-02T17:17:16.868488Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/amazinghand/lib/python3.12/site-packages/mujoco/viewer.py", line 590, in launch_passive
+    raise RuntimeError(
+RuntimeError: `launch_passive` requires that the Python script be run under `mjpython` on macOS

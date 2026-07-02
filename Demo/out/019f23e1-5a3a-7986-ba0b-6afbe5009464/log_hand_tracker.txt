@@ -1,0 +1,10 @@
+{"timestamp":"2026-07-02T17:30:01.846545Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+2026-07-02 13:30:02.512 python3[84743:4257277] WARNING: AVCaptureDeviceTypeExternal is deprecated for Continuity Cameras. Please use AVCaptureDeviceTypeContinuityCamera and add NSCameraUseContinuityCameraDeviceType to your Info.plist.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1783013404.061729 4257277 gl_context.cc:357] GL version: 2.1 (2.1 Metal - 89.3), renderer: Apple M4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1783013404.115984 4257895 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1783013404.130250 4257895 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+2026-07-02 13:30:06.823 python3[84743:4257277] +[IMKClient subclass]: chose IMKClient_Modern
+2026-07-02 13:30:06.823 python3[84743:4257277] +[IMKInputSession subclass]: chose IMKInputSession_Modern
+W0000 00:00:1783013410.659137 4257895 landmark_projection_calculator.cc:186] Using NORM_RECT without IMAGE_DIMENSIONS is only supported for the square ROI. Provide IMAGE_DIMENSIONS or use PROJECTION_MATRIX.

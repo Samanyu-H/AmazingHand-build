@@ -1,0 +1,16 @@
+Matplotlib is building the font cache; this may take a moment.
+Traceback (most recent call last):
+  File "/Users/samanyuholla/Documents/Robotics/AmazingHand/Demo/HandTracking/HandTracking/main.py", line 218, in <module>
+    main()
+  File "/Users/samanyuholla/Documents/Robotics/AmazingHand/Demo/HandTracking/HandTracking/main.py", line 173, in main
+    node = Node()
+           ^^^^^^
+RuntimeError: Could not initiate node from environment variable. For dynamic node, please add a node id in the initialization function.
+
+Caused by:
+   0: failed to init event stream
+   1: failed to register node with dora-daemon
+   2: version mismatch: message format v0.6.0 is not compatible with expected message format v0.8.0
+
+Location:
+    apis/rust/node/src/daemon_connection/mod.rs:71:30

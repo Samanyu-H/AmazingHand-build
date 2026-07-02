@@ -1,0 +1,8 @@
+{"timestamp":"2026-07-02T17:17:16.868457Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+OpenCV: not authorized to capture video (status 0), requesting...
+OpenCV: camera failed to properly initialize!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1783012637.064232 4243841 gl_context.cc:357] GL version: 2.1 (2.1 Metal - 89.3), renderer: Apple M4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+W0000 00:00:1783012637.074629 4244159 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.
+W0000 00:00:1783012637.078526 4244163 inference_feedback_manager.cc:114] Feedback manager requires a model with a single signature inference. Disabling support for feedback tensors.

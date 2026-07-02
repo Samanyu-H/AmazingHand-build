@@ -1,0 +1,4 @@
+{"timestamp":"2026-07-02T17:32:35.373592Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+2026-07-02 13:32:35.965 mjpython[84853:4260681] +[IMKClient subclass]: chose IMKClient_Modern
+{"timestamp":"2026-07-02T17:32:36.349921Z","level":"WARN","fields":{"message":"Ignoring output `mj_r_joints_pos` not in node's output list."},"target":"dora_node_api::node"}
+{"timestamp":"2026-07-02T17:36:28.538202Z","level":"WARN","fields":{"message":"Ignoring output `end` not in node's output list."},"target":"dora_node_api::node"}

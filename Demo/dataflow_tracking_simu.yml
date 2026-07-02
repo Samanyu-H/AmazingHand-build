@@ -10,7 +10,7 @@ nodes:
 
   - id: r_hand_simulation
     build: pip install -e AHSimulation
-    path: AHSimulation/AHSimulation/mj_mink_right.py
+    path: AHSimulation/AHSimulation/run_right.sh
     inputs:
       r_hand_pos: hand_tracker/r_hand_pos
       tick: dora/timer/millis/2
@@ -20,7 +20,7 @@ nodes:
 
   - id: l_hand_simulation
     build: pip install -e AHSimulation
-    path: AHSimulation/AHSimulation/mj_mink_left.py
+    path: AHSimulation/AHSimulation/run_left.sh
     inputs:
       l_hand_pos: hand_tracker/l_hand_pos
       tick: dora/timer/millis/2
